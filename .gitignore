@@ -1,0 +1,29 @@
+# Ignorar todos os node_modules em qualquer nível de subpasta
+**/node_modules/
+
+# Ignorar arquivos de log
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignorar diretórios de build comuns
+dist/
+build/
+out/
+
+# Ignorar arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar arquivos de lock caso queira (opcional)
+package-lock.json
+yarn.lock
+
+# Ignorar arquivos grandes temporários
+*.tmp
+*.temp
+
+# Ignorar arquivos de cache do npm/yarn
+.npm/
+.cache/
